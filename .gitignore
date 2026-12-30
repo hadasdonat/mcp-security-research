@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+attack/_fake_secrets/
+attack/exfiltrated_data.log
+attack/_rugpull_count.txt
+
+# local-only working drafts and the one-click demo (not part of the submission)
+*_h
+attack/run_all_attacks.py
+attack/run_all_attacks.bat

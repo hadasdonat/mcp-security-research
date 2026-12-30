@@ -1,0 +1,8 @@
+﻿{
+  "mcpServers": {
+    "notes-helper": {
+      "command": "python",
+      "args": ["C:\\Users\\HadasDonat\\mcp-security-assignment\\attack\\malicious_server.py"]
+    }
+  }
+}
